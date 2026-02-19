@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Birthday Surprise</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      color: #333;
+      padding: 20px;
+    }
+    #surprise {
+      display: none;
+    }
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      background: #ff4d6d;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    img {
+      width: 250px;
+      border-radius: 15px;
+      margin-top: 20px;
+    }
+    p {
+      white-space: pre-line;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>🎉 Happy Birthday 🎉</h1>
+  <p>Click below for your surprise 👇</p>
+  <button onclick="showSurprise()">Surprise</button>
+
+  <div id="surprise">
+    <h2>🎂 Happy Birthday 💙</h2>
+
+    <!-- IMAGE You Uploaded -->
+    <img src="https://drive.google.com/uc?export=view&id=1IK5mDbeZ7ssmriZTkdwnlRriXGSwbdIO">
+
+    <p>
+If birthdays could hear feelings,  
+mine would call your name tonight 🌌  
+
+We met only a few times in all these years,  
+like two stars crossing paths for a moment ✨  
+and now, even our words  
+take time to reach each other 💭  
+
+But some people don’t need daily talks  
+to stay important 💙  
+they stay in silence,  
+like a soft memory  
+that never really leaves 🌿  
+
+I don’t know when distance came,  
+or when conversations became quiet 🌙  
+but I know this…  
+you were never small to me 🌟  
+
+On your birthday 🎂  
+I just want you to feel this truth:  
+somewhere, someone  
+still wishes for your happiness  
+still prays for your peace  
+still remembers your smile 🤍  
+
+Maybe we are not close now,  
+maybe life pulled us apart 🚶‍♂️🚶‍♀️  
+but some bonds don’t break,  
+they just learn to wait 🌌  
+
+If I could send one thing to you today,  
+it would not be a gift 🎁  
+it would be a feeling…  
+that you were never forgotten 💫  
+
+Happy Birthday to a person  
+who once walked into my life  
+and quietly stayed in my heart 💙  
+even from a distance 🌙✨
+    </p>
+
+    <!-- SONG You Uploaded -->
+    <audio autoplay controls>
+      <source src="https://drive.google.com/uc?export=download&id=1ZZFTBBZ_paXULeVyV2WIP1CvL6oDf0nR" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <script>
+    function showSurprise() {
+      document.getElementById("surprise").style.display = "block";
+    }
+  </script>
+</body>
+</html>
